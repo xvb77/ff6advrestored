@@ -1,6 +1,6 @@
 # Final Fantasy VI Advance Restored v. 1.1
 
-**Fixed battle UI color so it matches dialogue/other menus properly.**
+*** Fixed battle UI color so it matches dialogue/other menus properly. ***
 
 A patch combining bugfixes, restorations, and quality-of-life improvements for **Final Fantasy VI Advance (USA)**.
 
